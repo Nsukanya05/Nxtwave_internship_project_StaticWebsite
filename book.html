@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Inquiry | Atlas Expeditions</title>
+<meta name="description" content="Begin your journey. Review requirements and submit an inquiry for your next Atlas expedition.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="book">
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo" aria-label="Atlas home">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 L11 11 L8.5 15.5 L13 13 Z" fill="currentColor" stroke="none"/></svg>
+      ATLAS
+    </a>
+    <button class="mobile-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="expeditions.html">Expeditions</a></li>
+      <li><a href="book.html" class="active">Book</a></li>
+      <li><a href="book.html" class="btn btn-primary">Inquire Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="page-banner">
+    <div class="container">
+      <p class="eyebrow">Begin Your Journey</p>
+      <h1>The Inquiry</h1>
+      <p class="status-line"><span class="status-dot"></span> Status: Accepting Applications</p>
+    </div>
+  </section>
+
+  <section class="inquiry-section">
+    <div class="container">
+      <div class="inquiry-grid">
+
+        <div class="requirements">
+          <h2 class="req-heading">Requirements &amp; Warnings</h2>
+          <div class="req-list">
+
+            <div class="req-card">
+              <span class="req-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z"/><path d="M9 12h6M12 9v6"/></svg>
+              </span>
+              <div>
+                <h3>Medical Clearance</h3>
+                <p>All participants must provide a medical certificate from a licensed physician confirming fitness for high-altitude or extreme environment activities.</p>
+              </div>
+            </div>
+
+            <div class="req-card">
+              <span class="req-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z"/></svg>
+              </span>
+              <div>
+                <h3>Travel Insurance</h3>
+                <p>Comprehensive travel insurance including emergency evacuation coverage (minimum $100,000) is mandatory for all expeditions.</p>
+              </div>
+            </div>
+
+            <div class="req-card">
+              <span class="req-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h8l4 4v14H7z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+              </span>
+              <div>
+                <h3>Experience Verification</h3>
+                <p>Extreme expeditions require documented prior experience. Our team will verify your climbing / trekking history during consultation.</p>
+              </div>
+            </div>
+
+            <div class="req-card warn">
+              <span class="req-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/></svg>
+              </span>
+              <div>
+                <h3>Risk Acknowledgment</h3>
+                <p>Extreme outdoor pursuits involve risks including injury and death. All participants must sign comprehensive liability waivers before departure.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="hq-block">
+            ATLAS EXPEDITIONS AG<br>
+            40.7128&deg; N, 74.0060&deg; W<br>
+            New York, United States
+          </div>
+        </div>
+
+        <div class="inquiry-panel">
+          <h2>Expedition Inquiry</h2>
+          <p class="panel-meta">Field Document // Classification: Open</p>
+
+          <form id="inquiryForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required autocomplete="given-name">
+              </div>
+              <div class="field">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required autocomplete="family-name">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+
+            <div class="field">
+              <label for="expedition">Expedition of Interest *</label>
+              <select id="expedition" name="expedition" required>
+                <option value="" selected disabled>Select an expedition</option>
+                <option value="k2">K2 Base Camp</option>
+                <option value="patagonia">Patagonia Traverse</option>
+                <option value="arctic">Arctic Expedition</option>
+                <option value="antarctic">Antarctic Peninsula</option>
+                <option value="amazon">Amazon Deep Jungle</option>
+                <option value="everest">Everest Base Camp</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="experience">Relevant Experience</label>
+              <textarea id="experience" name="experience" rows="2" placeholder="Describe your outdoor/expedition experience..."></textarea>
+            </div>
+
+            <div class="field">
+              <label for="message">Additional Message</label>
+              <textarea id="message" name="message" rows="2" placeholder="Questions or special requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+            <p class="form-note">Response time: 24&ndash;48 hours</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo" aria-label="Atlas home">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5 L11 11 L8.5 15.5 L13 13 Z" fill="currentColor" stroke="none"/></svg>
+          ATLAS
+        </a>
+        <p>Elite expeditions to Earth&rsquo;s last frontiers. We guide the bold beyond the edge of the map.</p>
+      </div>
+      <div class="footer-nav">
+        <p class="footer-heading">Navigate</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="expeditions.html">Expeditions</a>
+          <a href="book.html">Booking</a>
+        </div>
+      </div>
+      <div class="footer-connect-col">
+        <p class="footer-heading">Connect</p>
+        <p class="footer-connect">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg>
+          expeditions@atlas.com
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Atlas Expeditions. All rights reserved.</span>
+      <span class="coords">HQ: 40.7128&deg; N, 74.0060&deg; W</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
